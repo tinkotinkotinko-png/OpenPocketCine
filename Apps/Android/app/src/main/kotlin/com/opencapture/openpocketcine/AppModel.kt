@@ -586,6 +586,7 @@ class AppModel(
     override fun setGimbalSpeed(speed: GimbalSpeed) = session.setGimbalSpeed(speed)
     override fun setGimbalWaypoint(slot: GimbalWaypointSlot) = session.setGimbalWaypoint(slot)
     override fun clearGimbalWaypoint(slot: GimbalWaypointSlot) = session.clearGimbalWaypoint(slot)
+    override fun goToGimbalWaypoint(slot: GimbalWaypointSlot) = session.goToGimbalWaypoint(slot)
     override fun setGimbalLegDuration(ab: Double?, bc: Double?) = session.setGimbalLegDuration(ab, bc)
     override fun setGimbalSmoothness(value: Double) = session.setGimbalSmoothness(value)
     override fun setGimbalLoop(enabled: Boolean) = session.setGimbalLoop(enabled)
