@@ -22,6 +22,6 @@ fun ConnectionPhase.isBusy(): Boolean =
 object StartupConnectionCopy {
     // Frame Tap blocks pairing and connecting; DJI Mimo on any nearby phone holds the camera.
     // Same wording as iOS. Failure cards add `DjiFailures.DJI_APPS_TIP` themselves.
-    const val PAIRING_PRECHECK = "Before pairing, turn off DJI Frame Tap and force quit DJI Mimo."
-    const val STILL_LOOKING = "${DjiFailures.DJI_APPS_TIP} Make sure the camera is on and activated, then move closer."
+    const val PAIRING_PRECHECK = "ペアリングの前に、DJI Frame Tapをオフにし、DJI Mimoを完全に終了してください。"
+    const val STILL_LOOKING = "${DjiFailures.DJI_APPS_TIP} カメラの電源が入っていてアクティベート済みか確認し、スマホを近づけてください。"
 }

@@ -252,20 +252,20 @@ internal fun pairingWizard(
     radioOn: Boolean,
 ) = PairingWizard(
     bodies = listOf(
-        "Turn the camera on and keep the phone nearby. Pocket and Nano both appear. Choose the one you want.",
-        "If the camera shows Approve, tap it on that camera's screen. First-time pairing can wait up to 90 seconds.",
-        "We read the camera's network over Bluetooth, then join its Wi-Fi for you.",
-        "Exposure, LUTs and scopes go live as soon as the video link is up.",
+        "カメラの電源を入れ、スマホを近くに置いてください。見つかったカメラから使うものを選びます。",
+        "カメラに許可の表示が出たら、カメラの画面でタップしてください。初回のペアリングは最大90秒かかります。",
+        "Bluetoothでカメラのネットワーク情報を読み取り、自動でカメラのWi-Fiにつなぎます。",
+        "映像がつながると、露出・LUT・波形などがすぐ使えます。",
     ),
-    approveLines = listOf("Look for an Approve / pairing prompt", "Tap it on the camera screen"),
-    joinLines = listOf("Leave the camera on. It brings up its own Wi-Fi", "On 5.8 GHz that can take about a minute; we keep trying"),
+    approveLines = listOf("カメラに許可（ペアリング）の表示が出ます", "カメラの画面でタップしてください"),
+    joinLines = listOf("カメラの電源は入れたままにしてください。カメラが自分のWi-Fiを立ち上げます", "5.8GHzだと1分ほどかかることがあります。自動で待ち続けます"),
     label = label,
     joinedNetwork = joinedNetwork,
     vpnActive = vpnActive,
     blocker = when {
-        !granted && needsSettings -> "Open Settings"
+        !granted && needsSettings -> "設定を開く"
         !granted -> "Allow ${DiscoveryPermissions.settingsName(DiscoveryPermissions.discovery()).lowercase()}"
-        !radioOn -> "Turn Bluetooth on"
+        !radioOn -> "Bluetoothをオンにしてください"
         else -> null
     },
 )
