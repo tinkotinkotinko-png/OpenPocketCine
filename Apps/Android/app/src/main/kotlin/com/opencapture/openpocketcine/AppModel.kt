@@ -587,6 +587,8 @@ class AppModel(
     override fun setGimbalWaypoint(slot: GimbalWaypointSlot) = session.setGimbalWaypoint(slot)
     override fun clearGimbalWaypoint(slot: GimbalWaypointSlot) = session.clearGimbalWaypoint(slot)
     override fun goToGimbalWaypoint(slot: GimbalWaypointSlot) = session.goToGimbalWaypoint(slot)
+    override fun recordGimbalPreset(slot: GimbalWaypointSlot) = session.recordGimbalPreset(slot)
+    override fun presetHint(slot: GimbalWaypointSlot) = session.presetHint(slot)
     override fun setGimbalLegDuration(ab: Double?, bc: Double?) = session.setGimbalLegDuration(ab, bc)
     override fun setGimbalSmoothness(value: Double) = session.setGimbalSmoothness(value)
     override fun setGimbalLoop(enabled: Boolean) = session.setGimbalLoop(enabled)
